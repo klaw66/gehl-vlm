@@ -1,0 +1,51 @@
+image_id,path,human_presence_fr,built_env_fr
+upb_p10_1717217798665246,upb/data/images/p10/p10_1717217798665246.jpg,Non applicable,Bâtiments commerciaux présents;Bâtiments modernes présents;Bâtiments résidentiels présents;Bâtiments à usage mixte présents
+upb_p10_4285876834777685,upb/data/images/p10/p10_4285876834777685.jpg,Peuplement sparse (<20 personnes),Bâtiments historiques présents;Bâtiments à usage mixte présents
+upb_p10_4342910799075782,upb/data/images/p10/p10_4342910799075782.jpg,Vide,Bâtiments modernes présents;Bâtiments résidentiels présents
+upb_p10_4379283965437331,upb/data/images/p10/p10_4379283965437331.jpg,Modérément peuplé (20-50 personnes),Bâtiments commerciaux présents;Bâtiments résidentiels présents
+upb_p10_4383270765038842,upb/data/images/p10/p10_4383270765038842.jpg,Non applicable,Non applicable
+upb_p10_4437578276275422,upb/data/images/p10/p10_4437578276275422.jpg,Peuplement sparse (<20 personnes),Bâtiments historiques présents;Bâtiments à usage mixte présents
+upb_p10_4489741814387124,upb/data/images/p10/p10_4489741814387124.jpg,Peuplement sparse (<20 personnes),Bâtiments commerciaux présents;Non applicable
+upb_p10_4491680690861085,upb/data/images/p10/p10_4491680690861085.jpg,Peuplement sparse (<20 personnes),Bâtiments modernes présents;Non applicable
+upb_p10_4515880935107547,upb/data/images/p10/p10_4515880935107547.jpg,Peuplement sparse (<20 personnes),Bâtiments modernes présents;Bâtiments résidentiels présents
+upb_p10_4555861361108981,upb/data/images/p10/p10_4555861361108981.jpg,Non applicable,Bâtiments commerciaux présents;Bâtiments historiques présents;Bâtiments modernes présents
+upb_p6_1458612921288934,upb/data/images/p6/p6_1458612921288934.jpg,Vide,Bâtiments résidentiels présents
+upb_p6_1468772296798270,upb/data/images/p6/p6_1468772296798270.jpg,Bondé (>50 personnes),Non applicable
+upb_p6_1469124630599139,upb/data/images/p6/p6_1469124630599139.jpg,Vide,Bâtiments résidentiels présents
+upb_p6_1473915559612975,upb/data/images/p6/p6_1473915559612975.jpg,Vide,Non applicable
+upb_p6_1475483859469336,upb/data/images/p6/p6_1475483859469336.jpg,Vide,Bâtiments résidentiels présents
+upb_p6_1475542796599249,upb/data/images/p6/p6_1475542796599249.jpg,Vide,Bâtiments résidentiels présents
+upb_p6_1476562143195137,upb/data/images/p6/p6_1476562143195137.jpg,Vide,Non applicable
+upb_p6_4244487142248597,upb/data/images/p6/p6_4244487142248597.jpg,Bondé (>50 personnes),Bâtiments résidentiels présents
+upb_p6_4249091758448189,upb/data/images/p6/p6_4249091758448189.jpg,Vide,Bâtiments résidentiels présents
+upb_p6_4254638591212999,upb/data/images/p6/p6_4254638591212999.jpg,Vide,Bâtiments résidentiels présents
+upb_p7_1258724164547347,upb/data/images/p7/p7_1258724164547347.jpg,Vide,Bâtiments résidentiels présents
+upb_p7_1260331691303817,upb/data/images/p7/p7_1260331691303817.jpg,Vide,Bâtiments modernes présents;Bâtiments résidentiels présents
+upb_p7_1260686667705883,upb/data/images/p7/p7_1260686667705883.jpg,Peuplement sparse (<20 personnes),Non applicable
+upb_p7_1261209044336635,upb/data/images/p7/p7_1261209044336635.jpg,Bondé (>50 personnes),Bâtiments modernes présents
+upb_p7_1262642404279890,upb/data/images/p7/p7_1262642404279890.jpg,Bondé (>50 personnes),Bâtiments résidentiels présents
+upb_p7_1262738530786619,upb/data/images/p7/p7_1262738530786619.jpg,Bondé (>50 personnes),Bâtiments commerciaux présents;Bâtiments historiques présents;Bâtiments modernes présents
+upb_p7_1263557854320359,upb/data/images/p7/p7_1263557854320359.jpg,Vide,Bâtiments résidentiels présents
+upb_p7_1270030190061430,upb/data/images/p7/p7_1270030190061430.jpg,Vide,Bâtiments modernes présents
+upb_p7_1272540470813157,upb/data/images/p7/p7_1272540470813157.jpg,Vide,Bâtiments résidentiels présents
+upb_p7_322966342562668,upb/data/images/p7/p7_322966342562668.jpg,Peuplement sparse (<20 personnes),Bâtiments résidentiels présents
+upb_p8_1272741153453790,upb/data/images/p8/p8_1272741153453790.jpg,Vide,Bâtiments résidentiels présents
+upb_p8_1275551216463038,upb/data/images/p8/p8_1275551216463038.jpg,Peuplement sparse (<20 personnes),Bâtiments résidentiels présents
+upb_p8_1276070922807364,upb/data/images/p8/p8_1276070922807364.jpg,Peuplement sparse (<20 personnes),Non applicable
+upb_p8_1278047469550420,upb/data/images/p8/p8_1278047469550420.jpg,Vide,Bâtiments résidentiels présents
+upb_p8_1286840255495528,upb/data/images/p8/p8_1286840255495528.jpg,Peuplement sparse (<20 personnes),Bâtiments résidentiels présents
+upb_p8_1287652558419083,upb/data/images/p8/p8_1287652558419083.jpg,Vide,Bâtiments résidentiels présents
+upb_p8_1287694948546778,upb/data/images/p8/p8_1287694948546778.jpg,Vide,Bâtiments résidentiels présents
+upb_p8_1290695434833674,upb/data/images/p8/p8_1290695434833674.jpg,Vide,Non applicable
+upb_p8_1290862371597218,upb/data/images/p8/p8_1290862371597218.jpg,Peuplement sparse (<20 personnes),Bâtiments historiques présents;Bâtiments résidentiels présents
+upb_p8_1293115788058375,upb/data/images/p8/p8_1293115788058375.jpg,Vide,Bâtiments résidentiels présents
+upb_p9_1294042367755968,upb/data/images/p9/p9_1294042367755968.jpg,Vide,Bâtiments résidentiels présents
+upb_p9_1294251944622898,upb/data/images/p9/p9_1294251944622898.jpg,Vide,Non applicable
+upb_p9_1296656797814079,upb/data/images/p9/p9_1296656797814079.jpg,Vide,Bâtiments résidentiels présents;Non applicable
+upb_p9_1439303619794963,upb/data/images/p9/p9_1439303619794963.jpg,Non applicable,Bâtiments commerciaux présents;Bâtiments modernes présents;Bâtiments résidentiels présents;Bâtiments à usage mixte présents
+upb_p9_1440638759601991,upb/data/images/p9/p9_1440638759601991.jpg,Peuplement sparse (<20 personnes),Bâtiments résidentiels présents;Non applicable
+upb_p9_1441648926192692,upb/data/images/p9/p9_1441648926192692.jpg,Peuplement sparse (<20 personnes),Bâtiments commerciaux présents;Bâtiments historiques présents;Bâtiments modernes présents;Bâtiments résidentiels présents;Bâtiments à usage mixte présents
+upb_p9_1443772112656198,upb/data/images/p9/p9_1443772112656198.jpg,Non applicable,Bâtiments commerciaux présents;Bâtiments historiques présents;Bâtiments modernes présents;Bâtiments résidentiels présents;Bâtiments à usage mixte présents
+upb_p9_1446929005654565,upb/data/images/p9/p9_1446929005654565.jpg,Peuplement sparse (<20 personnes),Bâtiments historiques présents;Bâtiments résidentiels présents
+upb_p9_1447578899154773,upb/data/images/p9/p9_1447578899154773.jpg,Non applicable,Bâtiments résidentiels présents
+upb_p9_1456924748373499,upb/data/images/p9/p9_1456924748373499.jpg,Vide,Bâtiments résidentiels présents;Non applicable

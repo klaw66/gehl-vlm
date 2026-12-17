@@ -1,0 +1,361 @@
+parse_ok,facade_visible,grade,transparency,blank_wall,reason,image_id,model,condition,raw
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.",upb_p10_1717217798665246,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.",upb_p10_4285876834777685,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.",upb_p10_4342910799075782,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,B,medium,False,"The ground floor has relatively small units and some variation in function, with few blind or passive units.",upb_p10_4379283965437331,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has relatively small units and some variation in function, with few blind or passive units.""
+}"
+True,True,C,medium,False,"The ground floor has a mix of large and small units, some variation in function, and modest facade relief.",upb_p10_4383270765038842,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground floor has a mix of large and small units, some variation in function, and modest facade relief.",upb_p10_4437578276275422,Qwen2.5-VL-3B-Instruct,rubric,"```json
+{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has a mix of large and small units, some variation in function, and modest facade relief.""
+}
+```"
+True,True,C,medium,False,"The ground floor has a mix of large and small units, some variation in function, and modest facade relief.",upb_p10_4489741814387124,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,False,,,True,The image shows a fenced area with no visible buildings or ground-floor facades.,upb_p10_4491680690861085,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": true,
+  ""reason"": ""The image shows a fenced area with no visible buildings or ground-floor facades.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.",upb_p10_4515880935107547,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground floor has a mix of large and small units, some variation in function, and modest facade relief.",upb_p10_4555861361108981,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground-floor facades are mixed with both small and large units, some of which have few doors and passive functions.",upb_p6_1458612921288934,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades are mixed with both small and large units, some of which have few doors and passive functions.""
+}"
+True,True,B,medium,False,"The street has a mix of small and medium-sized units, some variation in function, and a few blind or passive units.",upb_p6_1468772296798270,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The street has a mix of small and medium-sized units, some variation in function, and a few blind or passive units.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.",upb_p6_1469124630599139,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,False,,,True,The image shows a road with no visible buildings or ground-floor facades.,upb_p6_1473915559612975,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": true,
+  ""reason"": ""The image shows a road with no visible buildings or ground-floor facades.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.",upb_p6_1475483859469336,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.""
+}"
+True,True,C,medium,False,"The street has a mix of large and small units, some variation in function, and modest facade relief.",upb_p6_1475542796599249,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The street has a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground floor has a mix of large and small units, some variation in function, and modest facade relief.",upb_p6_1476562143195137,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.",upb_p6_4244487142248597,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.",upb_p6_4249091758448189,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,B,medium,False,"The ground floor has relatively small units, some variation in function, and a mix of active and passive units.",upb_p6_4254638591212999,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has relatively small units, some variation in function, and a mix of active and passive units.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.",upb_p7_1258724164547347,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.""
+}"
+True,True,C,medium,False,"The street-level facade shows a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.",upb_p7_1260331691303817,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The street-level facade shows a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.""
+}"
+True,True,C,medium,False,"The image shows a street with trees and a path, but there are no clear buildings or ground-floor facades visible.",upb_p7_1260686667705883,Qwen2.5-VL-3B-Instruct,rubric,"```json
+{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The image shows a street with trees and a path, but there are no clear buildings or ground-floor facades visible.""
+}
+```"
+True,True,C,medium,False,"The ground-floor facades are mixed with both small and large units, some doors, and a mix of functions. There is some facade relief but not much detail.",upb_p7_1261209044336635,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades are mixed with both small and large units, some doors, and a mix of functions. There is some facade relief but not much detail.""
+}"
+True,True,C,medium,False,"The ground-floor facades are mixed with both small and large units, some variation in function, and modest facade relief.",upb_p7_1262642404279890,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades are mixed with both small and large units, some variation in function, and modest facade relief.""
+}"
+True,True,B,high,False,"The ground-floor facades have relatively small units, some variation in function, and few blind or passive units.",upb_p7_1262738530786619,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades have relatively small units, some variation in function, and few blind or passive units.""
+}"
+True,True,C,medium,False,"The ground-floor facades are mixed with both small and large units, some doors, and modest variation in function.",upb_p7_1263557854320359,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades are mixed with both small and large units, some doors, and modest variation in function.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.",upb_p7_1270030190061430,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The street has a mix of large and small units, some variation in function, modest facade relief, and few details.",upb_p7_1272540470813157,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The street has a mix of large and small units, some variation in function, modest facade relief, and few details.""
+}"
+True,True,C,medium,False,"The image shows a paved area with a yellow awning providing shade, but there are no visible buildings or ground-floor facades.",upb_p7_322966342562668,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The image shows a paved area with a yellow awning providing shade, but there are no visible buildings or ground-floor facades.""
+}"
+True,True,B,medium,False,"The street-level facade shows a mix of relatively small units with some variation in function, few blind or passive units, and moderate facade relief with some details.",upb_p8_1272741153453790,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The street-level facade shows a mix of relatively small units with some variation in function, few blind or passive units, and moderate facade relief with some details.""
+}"
+True,True,C,medium,False,"The ground-floor facades are mixed with both small and large units, some doors, and modest facade relief.",upb_p8_1275551216463038,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades are mixed with both small and large units, some doors, and modest facade relief.""
+}"
+True,True,C,medium,False,"The image shows a paved pathway with some trees and benches, but there are no buildings or ground-floor facades visible.",upb_p8_1276070922807364,Qwen2.5-VL-3B-Instruct,rubric,"```json
+{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The image shows a paved pathway with some trees and benches, but there are no buildings or ground-floor facades visible.""
+}
+```"
+True,True,C,medium,False,"The street-level facade shows a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.",upb_p8_1278047469550420,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The street-level facade shows a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.""
+}"
+True,True,C,medium,False,"The ground floor has a mix of large and small units, some variation in function, and modest facade relief.",upb_p8_1286840255495528,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground-floor facades are mixed with both small and large units, some doors, and modest facade relief.",upb_p8_1287652558419083,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades are mixed with both small and large units, some doors, and modest facade relief.""
+}"
+True,True,C,medium,False,"The street has a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.",upb_p8_1287694948546778,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The street has a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.""
+}"
+True,True,D,low,True,"The image shows an open area with no visible buildings, indicating a lack of ground-floor facades.",upb_p8_1290695434833674,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""The image shows an open area with no visible buildings, indicating a lack of ground-floor facades.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.",upb_p8_1290862371597218,Qwen2.5-VL-3B-Instruct,rubric,"```json
+{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.""
+}
+```"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.",upb_p8_1293115788058375,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.""
+}"
+True,True,C,medium,False,"The street has a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.",upb_p9_1294042367755968,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The street has a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.""
+}"
+True,True,C,medium,False,"The image shows a paved pathway with benches and potted plants, indicating a public space rather than a building facade.",upb_p9_1294251944622898,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The image shows a paved pathway with benches and potted plants, indicating a public space rather than a building facade.""
+}"
+True,False,,,True,No building ground floor is visible clearly enough to judge.,upb_p9_1296656797814079,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": true,
+  ""reason"": ""No building ground floor is visible clearly enough to judge.""
+}"
+True,True,C,medium,False,"The ground floor has a mix of large and small units, some variation in function, and modest facade relief.",upb_p9_1439303619794963,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground floor has a mix of large and small units, some variation in function, and modest facade relief.",upb_p9_1440638759601991,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.",upb_p9_1441648926192692,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.",upb_p9_1443772112656198,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, some variation in function, and modest facade relief.""
+}"
+True,True,C,medium,False,"The ground floor has a mix of large and small units, some variation in function, and modest facade relief.",upb_p9_1446929005654565,Qwen2.5-VL-3B-Instruct,rubric,"```json
+{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has a mix of large and small units, some variation in function, and modest facade relief.""
+}
+```"
+True,True,C,medium,False,"The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.",upb_p9_1447578899154773,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades show a mix of large and small units, modest variation in function, some blind and passive units, modest facade relief, and few details.""
+}"
+True,True,C,medium,False,"The street has a mix of large and small units, some variation in function, and modest facade relief.",upb_p9_1456924748373499,Qwen2.5-VL-3B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The street has a mix of large and small units, some variation in function, and modest facade relief.""
+}"

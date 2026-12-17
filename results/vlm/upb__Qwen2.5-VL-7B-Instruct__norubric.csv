@@ -1,0 +1,351 @@
+parse_ok,facade_visible,grade,transparency,blank_wall,reason,image_id,model,condition,raw
+True,True,B,medium,False,The ground-floor facades have some activity with visible storefronts and parked cars.,upb_p10_1717217798665246,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades have some activity with visible storefronts and parked cars.""
+}"
+True,True,B,low,False,"The ground floor has some activity with people walking and a parked van, but it's not very busy.",upb_p10_4285876834777685,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has some activity with people walking and a parked van, but it's not very busy.""
+}"
+True,True,D,low,True,The ground floors of the buildings are mostly blank walls with minimal activity.,upb_p10_4342910799075782,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""The ground floors of the buildings are mostly blank walls with minimal activity.""
+}"
+True,True,B,low,False,"The street is lively with people walking and outdoor seating areas, indicating moderate activity.",upb_p10_4379283965437331,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The street is lively with people walking and outdoor seating areas, indicating moderate activity.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p10_4383270765038842,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,True,C,low,False,The ground floor has some activity but not very high.,upb_p10_4437578276275422,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has some activity but not very high.""
+}"
+True,True,D,low,True,The ground floor facade is covered in graffiti and appears inactive.,upb_p10_4489741814387124,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""The ground floor facade is covered in graffiti and appears inactive.""
+}"
+True,True,D,low,True,The ground floor appears mostly blank with minimal activity.,upb_p10_4491680690861085,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""The ground floor appears mostly blank with minimal activity.""
+}"
+True,True,C,low,False,Buildings have some activity but not very high.,upb_p10_4515880935107547,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Buildings have some activity but not very high.""
+}"
+True,False,,,False,No clear view of the ground-floor facades due to obstructions.,upb_p10_4555861361108981,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No clear view of the ground-floor facades due to obstructions.""
+}"
+True,True,D,low,True,Buildings have closed walls with minimal visible activity.,upb_p6_1458612921288934,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""Buildings have closed walls with minimal visible activity.""
+}"
+True,True,A,low,False,"The street is bustling with activity, indicating high foot traffic.",upb_p6_1468772296798270,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""A"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The street is bustling with activity, indicating high foot traffic.""
+}"
+True,True,C,low,False,Buildings have some activity but not very high.,upb_p6_1469124630599139,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Buildings have some activity but not very high.""
+}"
+True,False,,,False,No building ground floor is visible in the image.,upb_p6_1473915559612975,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible in the image.""
+}"
+True,True,C,low,True,The ground floor appears mostly blank with minimal visible activity.,upb_p6_1475483859469336,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""The ground floor appears mostly blank with minimal visible activity.""
+}"
+True,False,,,,No clear view of ground-floor facades due to trees and distance.,upb_p6_1475542796599249,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": null,
+  ""reason"": ""No clear view of ground-floor facades due to trees and distance.""
+}"
+True,False,,,False,No buildings are visible in the image.,upb_p6_1476562143195137,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No buildings are visible in the image.""
+}"
+True,True,C,low,False,"The ground floor has some activity with parked cars and a 'For Rent' sign, but it's not very busy.",upb_p6_4244487142248597,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has some activity with parked cars and a 'For Rent' sign, but it's not very busy.""
+}"
+True,True,C,low,False,The ground floor has some activity with parked cars and a few visible windows.,upb_p6_4249091758448189,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has some activity with parked cars and a few visible windows.""
+}"
+True,True,B,low,False,The ground floor has some activity with parked cars and a visible entrance.,upb_p6_4254638591212999,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has some activity with parked cars and a visible entrance.""
+}"
+True,True,C,low,False,The ground floor of the house is partially visible but mostly obscured by trees.,upb_p7_1258724164547347,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor of the house is partially visible but mostly obscured by trees.""
+}"
+True,True,B,low,False,The ground floor facades of the buildings are partially visible but not fully clear due to the angle and distance.,upb_p7_1260331691303817,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor facades of the buildings are partially visible but not fully clear due to the angle and distance.""
+}"
+True,False,,,False,The image shows a forested path with no visible buildings.,upb_p7_1260686667705883,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""The image shows a forested path with no visible buildings.""
+}"
+True,True,D,low,True,"The ground floor facades appear mostly blank and closed, with limited activity.",upb_p7_1261209044336635,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""The ground floor facades appear mostly blank and closed, with limited activity.""
+}"
+True,False,,,False,No building ground floor is visible in the image.,upb_p7_1262642404279890,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible in the image.""
+}"
+True,True,C,low,False,The ground floor has some activity but not very high.,upb_p7_1262738530786619,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floor has some activity but not very high.""
+}"
+True,False,,,,No building ground floor is visible clearly enough to grade.,upb_p7_1263557854320359,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": null,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,True,C,low,False,Buildings have some activity but not very high.,upb_p7_1270030190061430,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Buildings have some activity but not very high.""
+}"
+True,True,C,low,True,The ground floor appears mostly closed with minimal glass or openings.,upb_p7_1272540470813157,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""The ground floor appears mostly closed with minimal glass or openings.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p7_322966342562668,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,True,C,low,False,Buildings have visible facades but lack clear activity.,upb_p8_1272741153453790,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Buildings have visible facades but lack clear activity.""
+}"
+True,True,C,low,False,Buildings have some activity but details are not clear.,upb_p8_1275551216463038,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Buildings have some activity but details are not clear.""
+}"
+True,False,,,False,No building ground floor is visible in the image.,upb_p8_1276070922807364,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible in the image.""
+}"
+True,True,C,low,True,The ground floor appears mostly closed with a blank wall.,upb_p8_1278047469550420,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""The ground floor appears mostly closed with a blank wall.""
+}"
+True,False,,,,No building ground floor is visible in the image.,upb_p8_1286840255495528,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": null,
+  ""reason"": ""No building ground floor is visible in the image.""
+}"
+True,False,,,,No building ground floor is visible clearly enough to grade.,upb_p8_1287652558419083,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": null,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p8_1287694948546778,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,False,No building ground floor is visible in the image.,upb_p8_1290695434833674,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible in the image.""
+}"
+True,True,C,low,False,Buildings have some activity but not very high.,upb_p8_1290862371597218,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Buildings have some activity but not very high.""
+}"
+True,True,C,low,False,Buildings have some activity but not very high.,upb_p8_1293115788058375,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Buildings have some activity but not very high.""
+}"
+True,True,C,low,False,Buildings have visible facades but appear somewhat muted due to foliage.,upb_p9_1294042367755968,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Buildings have visible facades but appear somewhat muted due to foliage.""
+}"
+True,False,,,False,No building ground floor is visible in the image.,upb_p9_1294251944622898,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible in the image.""
+}"
+True,False,,,,No building ground floor is visible in the image.,upb_p9_1296656797814079,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": null,
+  ""reason"": ""No building ground floor is visible in the image.""
+}"
+True,True,B,low,False,"The street is lined with various stalls and decorations, indicating moderate activity.",upb_p9_1439303619794963,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The street is lined with various stalls and decorations, indicating moderate activity.""
+}"
+True,False,,,,No building ground floor is visible in the image.,upb_p9_1440638759601991,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": null,
+  ""reason"": ""No building ground floor is visible in the image.""
+}"
+True,True,C,low,False,The ground-floor facades have some activity but are not very busy.,upb_p9_1441648926192692,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground-floor facades have some activity but are not very busy.""
+}"
+True,True,B,medium,False,"The ground floors have some activity with people walking and shops, but not densely populated.",upb_p9_1443772112656198,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""The ground floors have some activity with people walking and shops, but not densely populated.""
+}"
+True,True,C,low,True,The ground floor appears mostly blank with minimal activity.,upb_p9_1446929005654565,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""The ground floor appears mostly blank with minimal activity.""
+}"
+True,True,C,low,False,Ground-floor facades show some activity but details are not clear.,upb_p9_1447578899154773,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Ground-floor facades show some activity but details are not clear.""
+}"
+True,True,C,low,False,Buildings have some activity but not very high.,upb_p9_1456924748373499,Qwen2.5-VL-7B-Instruct,norubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Buildings have some activity but not very high.""
+}"

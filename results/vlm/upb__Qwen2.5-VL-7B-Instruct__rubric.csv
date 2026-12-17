@@ -1,0 +1,351 @@
+parse_ok,facade_visible,grade,transparency,blank_wall,reason,image_id,model,condition,raw
+True,True,B,medium,False,"Relatively small units with some variation in function, moderate facade relief, and details.",upb_p10_1717217798665246,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""Relatively small units with some variation in function, moderate facade relief, and details.""
+}"
+True,True,C,medium,False,Mix of large and small units with some variation in function.,upb_p10_4285876834777685,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""Mix of large and small units with some variation in function.""
+}"
+True,True,D,low,True,"Large units, almost no variation in function, many blind or uninteresting units.",upb_p10_4342910799075782,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""Large units, almost no variation in function, many blind or uninteresting units.""
+}"
+True,True,B,medium,False,"Relatively small units with some variation in function, few blind or passive units, and moderate facade relief.",upb_p10_4379283965437331,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""Relatively small units with some variation in function, few blind or passive units, and moderate facade relief.""
+}"
+True,False,,,True,No building ground floor is visible clearly enough to grade.,upb_p10_4383270765038842,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": true,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,True,C,low,False,Mix of large and small units with some variation in function.,upb_p10_4437578276275422,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Mix of large and small units with some variation in function.""
+}"
+True,False,,,True,No building ground floor is visible clearly enough to grade.,upb_p10_4489741814387124,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": true,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,True,No building ground floor is visible clearly enough to grade.,upb_p10_4491680690861085,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": true,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,False,No ground-floor facades are visible.,upb_p10_4515880935107547,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor facades are visible.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p10_4555861361108981,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,False,No ground-floor facades are visible.,upb_p6_1458612921288934,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor facades are visible.""
+}"
+True,True,A,high,False,"Small units, many doors, large variation in function, lots of character in facade relief, good details and materials.",upb_p6_1468772296798270,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""A"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""Small units, many doors, large variation in function, lots of character in facade relief, good details and materials.""
+}"
+True,False,,,False,Buildings are partially obscured by trees and vegetation.,upb_p6_1469124630599139,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""Buildings are partially obscured by trees and vegetation.""
+}"
+True,False,,,True,No building ground floor is visible.,upb_p6_1473915559612975,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": true,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,True,No ground-floor facades are visible due to trees and snow.,upb_p6_1475483859469336,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": true,
+  ""reason"": ""No ground-floor facades are visible due to trees and snow.""
+}"
+True,False,,,False,No buildings are visible at the ground level.,upb_p6_1475542796599249,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No buildings are visible at the ground level.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p6_1476562143195137,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,True,C,low,False,Mix of large and small units with some variation in function.,upb_p6_4244487142248597,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Mix of large and small units with some variation in function.""
+}"
+True,True,C,medium,False,Mix of large and small units with some variation in function.,upb_p6_4249091758448189,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""Mix of large and small units with some variation in function.""
+}"
+True,True,B,medium,False,"Relatively small units with some variation in function, moderate facade relief, and details.",upb_p6_4254638591212999,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""Relatively small units with some variation in function, moderate facade relief, and details.""
+}"
+True,True,E,low,True,"Large units, few doors, uniform facades with no relief.",upb_p7_1258724164547347,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""E"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""Large units, few doors, uniform facades with no relief.""
+}"
+True,True,D,low,True,"Large units with minimal variation in function, few doors, and uniform facades.",upb_p7_1260331691303817,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""Large units with minimal variation in function, few doors, and uniform facades.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p7_1260686667705883,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,False,No ground-floor facades are visible.,upb_p7_1261209044336635,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor facades are visible.""
+}"
+True,False,,,True,No building ground floor is visible clearly enough to grade.,upb_p7_1262642404279890,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": true,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,True,C,medium,False,Mix of large and small units with some variation in function.,upb_p7_1262738530786619,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""Mix of large and small units with some variation in function.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p7_1263557854320359,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,True,D,low,True,"Large units with little variation in function, many blind or uninteresting units.",upb_p7_1270030190061430,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""Large units with little variation in function, many blind or uninteresting units.""
+}"
+True,False,,,False,No ground-floor facades are visible due to trees and distance.,upb_p7_1272540470813157,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor facades are visible due to trees and distance.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p7_322966342562668,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,True,D,low,True,"Large units with minimal variation in function, few doors, and uniform facades.",upb_p8_1272741153453790,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""Large units with minimal variation in function, few doors, and uniform facades.""
+}"
+True,False,,,False,No ground-floor facades are visible due to trees and fencing.,upb_p8_1275551216463038,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor facades are visible due to trees and fencing.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p8_1276070922807364,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,True,No ground-floor facades are visible due to fencing and trees.,upb_p8_1278047469550420,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": true,
+  ""reason"": ""No ground-floor facades are visible due to fencing and trees.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p8_1286840255495528,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,False,No ground-floor facades are visible in the image.,upb_p8_1287652558419083,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor facades are visible in the image.""
+}"
+True,False,,,False,No ground-floor buildings are visible.,upb_p8_1287694948546778,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor buildings are visible.""
+}"
+True,False,,,False,No building ground floor visible.,upb_p8_1290695434833674,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor visible.""
+}"
+True,False,,,False,No ground-floor facades are visible.,upb_p8_1290862371597218,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor facades are visible.""
+}"
+True,True,C,medium,False,Mix of large and small units with some variation in function.,upb_p8_1293115788058375,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""Mix of large and small units with some variation in function.""
+}"
+True,False,,,False,No ground-floor facades are visible due to trees and fencing.,upb_p9_1294042367755968,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor facades are visible due to trees and fencing.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p9_1294251944622898,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p9_1296656797814079,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,False,No ground-floor facades are visible.,upb_p9_1439303619794963,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor facades are visible.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p9_1440638759601991,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,True,C,medium,False,Mix of large and small units with some variation in function.,upb_p9_1441648926192692,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""Mix of large and small units with some variation in function.""
+}"
+True,True,C,medium,False,Mix of large and small units with some variation in function.,upb_p9_1443772112656198,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""Mix of large and small units with some variation in function.""
+}"
+True,True,D,low,True,"Large units, almost no variation in function, many blind or uninteresting units.",upb_p9_1446929005654565,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""Large units, almost no variation in function, many blind or uninteresting units.""
+}"
+True,True,D,low,True,"Large units with minimal variation in function, few doors, and uniform facades.",upb_p9_1447578899154773,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": true,
+  ""grade"": ""D"",
+  ""transparency"": ""low"",
+  ""blank_wall"": true,
+  ""reason"": ""Large units with minimal variation in function, few doors, and uniform facades.""
+}"
+True,False,,,False,No ground-floor facades are visible due to trees and distance.,upb_p9_1456924748373499,Qwen2.5-VL-7B-Instruct,rubric,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No ground-floor facades are visible due to trees and distance.""
+}"

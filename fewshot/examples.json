@@ -1,0 +1,7 @@
+[
+ {"path": "fewshot_pool/50e5f7d9d7c3df413b0005a7.jpg", "answer": {"facade_visible": true, "grade": "A", "transparency": "high", "blank_wall": false, "reason": "Many small shopfronts side by side with signs, doors and display windows along the sidewalk."}},
+ {"path": "fewshot_pool/51408b46fdc9f0358700e8ce.jpg", "answer": {"facade_visible": true, "grade": "C", "transparency": "medium", "blank_wall": false, "reason": "Residential blocks with one small shop at street level mixed with plain ground floors."}},
+ {"path": "fewshot_pool/50f5ec42fdc9f065f00088e8.jpg", "answer": {"facade_visible": true, "grade": "D", "transparency": "low", "blank_wall": false, "reason": "Houses front the street with gates and garage doors, few windows and no shops."}},
+ {"path": "fewshot_pool/50f5eb61fdc9f065f0008229.jpg", "answer": {"facade_visible": true, "grade": "E", "transparency": "low", "blank_wall": true, "reason": "A long warehouse wall with billboards and no doors or windows at street level."}},
+ {"path": "fewshot_pool/5140b80dfdc9f04926001b76.jpg", "answer": {"facade_visible": false, "grade": null, "transparency": null, "blank_wall": false, "reason": "Wide road lined with trees; no building ground floor is visible."}}
+]

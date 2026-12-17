@@ -1,0 +1,351 @@
+parse_ok,facade_visible,grade,transparency,blank_wall,reason,image_id,model,condition,raw
+True,True,B,high,False,Small shops with many doors and signs along the sidewalk.,upb_p10_1717217798665246,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""Small shops with many doors and signs along the sidewalk.""
+}"
+True,True,B,high,False,Small shops with many doors and signs along the sidewalk.,upb_p10_4285876834777685,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""Small shops with many doors and signs along the sidewalk.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p10_4342910799075782,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,True,A,high,False,"Many small shopfronts with signs, doors, and display windows along the sidewalk.",upb_p10_4379283965437331,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""A"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""Many small shopfronts with signs, doors, and display windows along the sidewalk.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p10_4383270765038842,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,True,B,high,False,Small shops with many doors and signs along the sidewalk.,upb_p10_4437578276275422,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""Small shops with many doors and signs along the sidewalk.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p10_4489741814387124,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p10_4491680690861085,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p10_4515880935107547,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p10_4555861361108981,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p6_1458612921288934,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,True,A,high,False,"Many small shopfronts with signs, doors, and display windows along the sidewalk.",upb_p6_1468772296798270,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""A"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""Many small shopfronts with signs, doors, and display windows along the sidewalk.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p6_1469124630599139,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p6_1473915559612975,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible clearly enough to grade.,upb_p6_1475483859469336,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible clearly enough to grade.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p6_1475542796599249,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p6_1476562143195137,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,True,C,low,False,Residential buildings with some ground-floor units and a mix of windows and doors.,upb_p6_4244487142248597,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Residential buildings with some ground-floor units and a mix of windows and doors.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p6_4249091758448189,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,True,B,high,False,Small shops with many doors and signs along the sidewalk.,upb_p6_4254638591212999,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""Small shops with many doors and signs along the sidewalk.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p7_1258724164547347,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p7_1260331691303817,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p7_1260686667705883,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p7_1261209044336635,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p7_1262642404279890,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,True,B,medium,False,Several small shopfronts with signs and doors along the sidewalk.,upb_p7_1262738530786619,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""medium"",
+  ""blank_wall"": false,
+  ""reason"": ""Several small shopfronts with signs and doors along the sidewalk.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p7_1263557854320359,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p7_1270030190061430,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p7_1272540470813157,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p7_322966342562668,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p8_1272741153453790,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p8_1275551216463038,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p8_1276070922807364,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p8_1278047469550420,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p8_1286840255495528,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p8_1287652558419083,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p8_1287694948546778,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p8_1290695434833674,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p8_1290862371597218,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,True,C,low,False,"Residential houses with some ground-floor doors and windows, but not many.",upb_p8_1293115788058375,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""C"",
+  ""transparency"": ""low"",
+  ""blank_wall"": false,
+  ""reason"": ""Residential houses with some ground-floor doors and windows, but not many.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p9_1294042367755968,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p9_1294251944622898,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p9_1296656797814079,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,True,A,high,False,"Many small shopfronts with signs, doors, and display windows along the sidewalk.",upb_p9_1439303619794963,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""A"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""Many small shopfronts with signs, doors, and display windows along the sidewalk.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p9_1440638759601991,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,True,B,high,False,Small shops with many doors and signs along the sidewalk.,upb_p9_1441648926192692,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""Small shops with many doors and signs along the sidewalk.""
+}"
+True,True,B,high,False,Several small shops with visible doors and signage along the sidewalk.,upb_p9_1443772112656198,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": true,
+  ""grade"": ""B"",
+  ""transparency"": ""high"",
+  ""blank_wall"": false,
+  ""reason"": ""Several small shops with visible doors and signage along the sidewalk.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p9_1446929005654565,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p9_1447578899154773,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
+True,False,,,False,No building ground floor is visible.,upb_p9_1456924748373499,Qwen2.5-VL-7B-Instruct,fewshot,"{
+  ""facade_visible"": false,
+  ""grade"": null,
+  ""transparency"": null,
+  ""blank_wall"": false,
+  ""reason"": ""No building ground floor is visible.""
+}"
