@@ -85,13 +85,8 @@ Qwen2.5-VL-7B × {no rubric, rubric, few-shot} on all three datasets (1,200 + 1,
 0 JSON parse failures in every run. All numbers are in
 `results/summary.md`; raw model text is kept in the `raw` column of `results/vlm/*.csv`.
 
-Quick end-to-end demo on 20 images (~40 s on one RTX 3090 once models are cached):
-
-```bash
-CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 bash scripts/demo.sh
-```
-
-(env vars `DATASET`, `MODEL`, `N` override the defaults; output goes to `demo_results/`.)
+Demo on 20 images, typed step by step: see [DEMO.md](DEMO.md) (commands + narration script).
+The same steps in one go: `bash scripts/demo.sh` (~2 min on one RTX 3090; output in `demo_results/`).
 
 ## Layout
 
