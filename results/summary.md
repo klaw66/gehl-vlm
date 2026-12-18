@@ -4,46 +4,26 @@
 
 | dataset | model | condition | images | parse failures | facade visible | grade dist (A/B/C/D/E) |
 |---|---|---|---|---|---|---|
-| osv | Qwen2.5-VL-3B-Instruct | norubric | 1200 | 0 | 1154 | 339/761/14/0/40 |
-| osv | Qwen2.5-VL-3B-Instruct | rubric | 1200 | 0 | 1193 | 0/17/1157/19/0 |
 | osv | Qwen2.5-VL-7B-Instruct | fewshot | 1200 | 0 | 476 | 50/279/113/30/4 |
 | osv | Qwen2.5-VL-7B-Instruct | norubric | 1200 | 0 | 1170 | 0/255/835/62/18 |
 | osv | Qwen2.5-VL-7B-Instruct | rubric | 1200 | 0 | 1014 | 0/123/416/465/10 |
-| pp | Qwen2.5-VL-3B-Instruct | norubric | 1200 | 0 | 808 | 278/505/12/0/13 |
-| pp | Qwen2.5-VL-3B-Instruct | rubric | 1200 | 0 | 1097 | 0/23/1026/48/0 |
 | pp | Qwen2.5-VL-7B-Instruct | fewshot | 1200 | 0 | 160 | 7/114/30/9/0 |
 | pp | Qwen2.5-VL-7B-Instruct | norubric | 1200 | 0 | 818 | 0/109/588/102/19 |
 | pp | Qwen2.5-VL-7B-Instruct | rubric | 1200 | 0 | 685 | 0/53/193/390/49 |
-| upb | Qwen2.5-VL-3B-Instruct | norubric | 50 | 0 | 32 | 5/27/0/0/0 |
-| upb | Qwen2.5-VL-3B-Instruct | rubric | 50 | 0 | 47 | 0/5/41/1/0 |
 | upb | Qwen2.5-VL-7B-Instruct | fewshot | 50 | 0 | 12 | 3/7/2/0/0 |
 | upb | Qwen2.5-VL-7B-Instruct | norubric | 50 | 0 | 33 | 1/7/20/5/0 |
 | upb | Qwen2.5-VL-7B-Instruct | rubric | 50 | 0 | 19 | 1/3/8/6/1 |
 
-## Q1a. Agreement between models
-
-| dataset | condition | pair | n (both gradable) | exact agree | quadratic-weighted kappa | facade_visible kappa (n) |
-|---|---|---|---|---|---|---|
-| osv | norubric | Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct | 1143 | 0.13 | 0.126 | 0.484 (1200) |
-| osv | rubric | Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct | 1012 | 0.42 | 0.059 | 0.041 (1200) |
-| pp | norubric | Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct | 756 | 0.08 | 0.059 | 0.783 (1200) |
-| pp | rubric | Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct | 685 | 0.29 | 0.080 | 0.222 (1200) |
-| upb | norubric | Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct | 30 | 0.17 | 0.178 | 0.780 (50) |
-| upb | rubric | Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct | 19 | 0.47 | 0.321 | 0.075 (50) |
-
-## Q1b. Prompt conditions (same model)
+## Q1. Consistency across prompt conditions (same model, same images)
 
 | dataset | model | pair | n | mean score c1 | mean score c2 | quadratic-weighted kappa |
 |---|---|---|---|---|---|---|
-| osv | Qwen2.5-VL-3B-Instruct | norubric vs rubric | 1151 | 4.18 | 3.00 | 0.040 |
 | osv | Qwen2.5-VL-7B-Instruct | fewshot vs norubric | 476 | 3.72 | 3.36 | 0.326 |
 | osv | Qwen2.5-VL-7B-Instruct | fewshot vs rubric | 471 | 3.71 | 3.04 | 0.325 |
 | osv | Qwen2.5-VL-7B-Instruct | norubric vs rubric | 1014 | 3.17 | 2.64 | 0.362 |
-| pp | Qwen2.5-VL-3B-Instruct | norubric vs rubric | 807 | 4.28 | 3.01 | 0.027 |
 | pp | Qwen2.5-VL-7B-Instruct | fewshot vs norubric | 160 | 3.74 | 3.37 | 0.344 |
 | pp | Qwen2.5-VL-7B-Instruct | fewshot vs rubric | 160 | 3.74 | 3.08 | 0.269 |
 | pp | Qwen2.5-VL-7B-Instruct | norubric vs rubric | 681 | 3.02 | 2.37 | 0.302 |
-| upb | Qwen2.5-VL-3B-Instruct | norubric vs rubric | 31 | 4.16 | 3.16 | 0.162 |
 | upb | Qwen2.5-VL-7B-Instruct | fewshot vs norubric | 12 | 4.08 | 3.67 | 0.571 |
 | upb | Qwen2.5-VL-7B-Instruct | fewshot vs rubric | 11 | 4.00 | 3.45 | 0.500 |
 | upb | Qwen2.5-VL-7B-Instruct | norubric vs rubric | 19 | 3.37 | 2.84 | 0.537 |
@@ -52,59 +32,18 @@
 
 | dataset | model | condition | outcome | n used | excluded (no facade / parse fail) | rho | 95% CI | p |
 |---|---|---|---|---|---|---|---|---|
-| osv | Qwen2.5-VL-3B-Instruct | norubric | n_people | 1154 | 46 | -0.036 | [-0.092, 0.023] | 0.221 |
-| osv | Qwen2.5-VL-3B-Instruct | rubric | n_people | 1193 | 7 | 0.096 | [0.044, 0.149] | 0.00086 |
-| osv | Qwen2.5-VL-7B-Instruct | fewshot | n_people | 476 | 724 | 0.213 | [0.130, 0.296] | 2.86e-06 |
-| osv | Qwen2.5-VL-7B-Instruct | norubric | n_people | 1170 | 30 | 0.317 | [0.260, 0.371] | 9.65e-29 |
-| osv | Qwen2.5-VL-7B-Instruct | rubric | n_people | 1014 | 186 | 0.329 | [0.271, 0.387] | 4.39e-27 |
-| pp | Qwen2.5-VL-3B-Instruct | norubric | n_people | 808 | 392 | 0.011 | [-0.054, 0.081] | 0.764 |
-| pp | Qwen2.5-VL-3B-Instruct | norubric | PlacePulse beautiful score (human) | 808 | 392 | 0.113 | [0.039, 0.183] | 0.00125 |
-| pp | Qwen2.5-VL-3B-Instruct | rubric | n_people | 1097 | 103 | 0.090 | [0.050, 0.133] | 0.00292 |
-| pp | Qwen2.5-VL-3B-Instruct | rubric | PlacePulse beautiful score (human) | 1097 | 103 | 0.163 | [0.107, 0.218] | 5.39e-08 |
-| pp | Qwen2.5-VL-7B-Instruct | fewshot | n_people | 160 | 1040 | 0.166 | [0.004, 0.302] | 0.0364 |
-| pp | Qwen2.5-VL-7B-Instruct | fewshot | PlacePulse beautiful score (human) | 160 | 1040 | 0.051 | [-0.132, 0.235] | 0.522 |
-| pp | Qwen2.5-VL-7B-Instruct | norubric | n_people | 818 | 382 | 0.104 | [0.037, 0.178] | 0.00279 |
-| pp | Qwen2.5-VL-7B-Instruct | norubric | PlacePulse beautiful score (human) | 818 | 382 | 0.110 | [0.044, 0.175] | 0.00169 |
-| pp | Qwen2.5-VL-7B-Instruct | rubric | n_people | 685 | 515 | 0.202 | [0.125, 0.278] | 9.61e-08 |
-| pp | Qwen2.5-VL-7B-Instruct | rubric | PlacePulse beautiful score (human) | 685 | 515 | 0.025 | [-0.047, 0.099] | 0.512 |
-| upb | Qwen2.5-VL-3B-Instruct | norubric | n_people | 32 | 18 | 0.212 | [-0.228, 0.573] | 0.244 |
-| upb | Qwen2.5-VL-3B-Instruct | norubric | UPB human presence (human, 0-3) | 27 | 23 | 0.184 | [-0.240, 0.572] | 0.359 |
-| upb | Qwen2.5-VL-3B-Instruct | rubric | n_people | 47 | 3 | 0.223 | [-0.140, 0.538] | 0.132 |
-| upb | Qwen2.5-VL-3B-Instruct | rubric | UPB human presence (human, 0-3) | 41 | 9 | 0.256 | [-0.148, 0.567] | 0.107 |
-| upb | Qwen2.5-VL-7B-Instruct | fewshot | n_people | 12 | 38 | 0.748 | [0.402, 0.945] | 0.00511 |
-| upb | Qwen2.5-VL-7B-Instruct | fewshot | UPB human presence (human, 0-3) | 9 | 41 | 0.302 | [-0.541, 0.952] | 0.43 |
-| upb | Qwen2.5-VL-7B-Instruct | norubric | n_people | 33 | 17 | 0.411 | [0.028, 0.712] | 0.0176 |
-| upb | Qwen2.5-VL-7B-Instruct | norubric | UPB human presence (human, 0-3) | 29 | 21 | 0.054 | [-0.367, 0.450] | 0.78 |
-| upb | Qwen2.5-VL-7B-Instruct | rubric | n_people | 19 | 31 | 0.569 | [0.172, 0.852] | 0.011 |
-| upb | Qwen2.5-VL-7B-Instruct | rubric | UPB human presence (human, 0-3) | 16 | 34 | 0.544 | [0.092, 0.866] | 0.0292 |
-
-## Q2 robustness: common image set (7B facade_visible & both models gradable)
-
-| dataset | condition | model | outcome | n | rho | 95% CI | p |
-|---|---|---|---|---|---|---|---|
-| osv | norubric | Qwen2.5-VL-3B-Instruct | n_people | 1143 | -0.035 | [-0.094, 0.022] | 0.234 |
-| osv | norubric | Qwen2.5-VL-7B-Instruct | n_people | 1143 | 0.323 | [0.269, 0.380] | 4.07e-29 |
-| osv | rubric | Qwen2.5-VL-3B-Instruct | n_people | 1012 | 0.096 | [0.029, 0.153] | 0.00217 |
-| osv | rubric | Qwen2.5-VL-7B-Instruct | n_people | 1012 | 0.328 | [0.267, 0.384] | 7.1e-27 |
-| pp | norubric | Qwen2.5-VL-3B-Instruct | n_people | 756 | 0.003 | [-0.065, 0.075] | 0.925 |
-| pp | norubric | Qwen2.5-VL-3B-Instruct | PlacePulse beautiful score (human) | 756 | 0.128 | [0.059, 0.200] | 0.000409 |
-| pp | norubric | Qwen2.5-VL-7B-Instruct | n_people | 756 | 0.108 | [0.037, 0.181] | 0.00295 |
-| pp | norubric | Qwen2.5-VL-7B-Instruct | PlacePulse beautiful score (human) | 756 | 0.091 | [0.020, 0.161] | 0.0127 |
-| pp | rubric | Qwen2.5-VL-3B-Instruct | n_people | 685 | 0.068 | [0.006, 0.134] | 0.0768 |
-| pp | rubric | Qwen2.5-VL-3B-Instruct | PlacePulse beautiful score (human) | 685 | 0.151 | [0.081, 0.215] | 7.44e-05 |
-| pp | rubric | Qwen2.5-VL-7B-Instruct | n_people | 685 | 0.202 | [0.127, 0.274] | 9.61e-08 |
-| pp | rubric | Qwen2.5-VL-7B-Instruct | PlacePulse beautiful score (human) | 685 | 0.025 | [-0.054, 0.100] | 0.512 |
-| upb | norubric | Qwen2.5-VL-3B-Instruct | n_people | 30 | 0.213 | [-0.256, 0.596] | 0.258 |
-| upb | norubric | Qwen2.5-VL-7B-Instruct | n_people | 30 | 0.440 | [0.013, 0.750] | 0.0151 |
-| upb | rubric | Qwen2.5-VL-3B-Instruct | n_people | 19 | 0.205 | [-0.382, 0.685] | 0.4 |
-| upb | rubric | Qwen2.5-VL-7B-Instruct | n_people | 19 | 0.569 | [0.134, 0.844] | 0.011 |
-
-## Q2 robustness: osv without 38 images flagged upside-down by CLIP
-
-| model | condition | n | rho | 95% CI | p |
-|---|---|---|---|---|---|
-| Qwen2.5-VL-3B-Instruct | norubric | 1117 | -0.017 | [-0.075, 0.042] | 0.576 |
-| Qwen2.5-VL-3B-Instruct | rubric | 1158 | 0.107 | [0.051, 0.160] | 0.000258 |
-| Qwen2.5-VL-7B-Instruct | fewshot | 468 | 0.221 | [0.132, 0.304] | 1.36e-06 |
-| Qwen2.5-VL-7B-Instruct | norubric | 1132 | 0.331 | [0.272, 0.391] | 2.13e-30 |
-| Qwen2.5-VL-7B-Instruct | rubric | 985 | 0.337 | [0.280, 0.393] | 1.39e-27 |
+| osv | Qwen2.5-VL-7B-Instruct | fewshot | n_people | 476 | 724 | 0.213 | [0.123, 0.298] | 2.86e-06 |
+| osv | Qwen2.5-VL-7B-Instruct | norubric | n_people | 1170 | 30 | 0.317 | [0.260, 0.372] | 9.65e-29 |
+| osv | Qwen2.5-VL-7B-Instruct | rubric | n_people | 1014 | 186 | 0.329 | [0.269, 0.386] | 4.39e-27 |
+| pp | Qwen2.5-VL-7B-Instruct | fewshot | n_people | 160 | 1040 | 0.166 | [0.027, 0.304] | 0.0364 |
+| pp | Qwen2.5-VL-7B-Instruct | fewshot | PlacePulse beautiful score (human) | 160 | 1040 | 0.051 | [-0.133, 0.240] | 0.522 |
+| pp | Qwen2.5-VL-7B-Instruct | norubric | n_people | 818 | 382 | 0.104 | [0.035, 0.173] | 0.00279 |
+| pp | Qwen2.5-VL-7B-Instruct | norubric | PlacePulse beautiful score (human) | 818 | 382 | 0.110 | [0.042, 0.178] | 0.00169 |
+| pp | Qwen2.5-VL-7B-Instruct | rubric | n_people | 685 | 515 | 0.202 | [0.127, 0.276] | 9.61e-08 |
+| pp | Qwen2.5-VL-7B-Instruct | rubric | PlacePulse beautiful score (human) | 685 | 515 | 0.025 | [-0.047, 0.100] | 0.512 |
+| upb | Qwen2.5-VL-7B-Instruct | fewshot | n_people | 12 | 38 | 0.748 | [0.419, 0.952] | 0.00511 |
+| upb | Qwen2.5-VL-7B-Instruct | fewshot | UPB human presence (human, 0-3) | 9 | 41 | 0.302 | [-0.500, 0.964] | 0.43 |
+| upb | Qwen2.5-VL-7B-Instruct | norubric | n_people | 33 | 17 | 0.411 | [-0.004, 0.709] | 0.0176 |
+| upb | Qwen2.5-VL-7B-Instruct | norubric | UPB human presence (human, 0-3) | 29 | 21 | 0.054 | [-0.385, 0.443] | 0.78 |
+| upb | Qwen2.5-VL-7B-Instruct | rubric | n_people | 19 | 31 | 0.569 | [0.145, 0.846] | 0.011 |
+| upb | Qwen2.5-VL-7B-Instruct | rubric | UPB human presence (human, 0-3) | 16 | 34 | 0.544 | [0.087, 0.861] | 0.0292 |

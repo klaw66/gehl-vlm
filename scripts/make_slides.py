@@ -24,7 +24,7 @@ DARK = RGBColor(0x23, 0x2A, 0x33)          # charcoal (asphalt)
 ACC = RGBColor(0xB8, 0x50, 0x42)           # terracotta (brick facade)
 CARD = RGBColor(0xF1, 0xF2, 0xF4)
 WHITE = RGBColor(0xFF, 0xFF, 0xFF)
-M7, M3 = "Qwen2.5-VL-7B-Instruct", "Qwen2.5-VL-3B-Instruct"
+M7 = "Qwen2.5-VL-7B-Instruct"
 
 prs = Presentation()
 prs.slide_width, prs.slide_height = Inches(13.333), Inches(7.5)
@@ -150,7 +150,7 @@ s = new_slide(None, dark=True)
 text(s, 0.8, 2.0, 11.5, 1.2, "Is Jan Gehl Right?", size=54, bold=True, color=WHITE)
 text(s, 0.8, 3.2, 11.5, 0.8, "Vision-Language Model로 도시설계 이론(활성 저층부 입면)을 대규모로 점검하기",
      size=22, color=RGBColor(0xE6, 0xB8, 0xAE))
-text(s, 0.8, 5.6, 11.5, 0.9, ["딥러닝 Final Project · [이름 / 학번]", "Qwen2.5-VL 3B·7B · RT-DETR · CLIP  |  OSV-5M · Place Pulse 2.0 · UPB"],
+text(s, 0.8, 5.6, 11.5, 0.9, ["딥러닝 Final Project · [이름 / 학번]", "Qwen2.5-VL-7B · RT-DETR · CLIP  |  OSV-5M · Place Pulse 2.0 · UPB"],
      size=15, color=RGBColor(0xC9, 0xCE, 0xD4))
 
 # ---------------------------------------------------------------- 2. background
@@ -189,7 +189,7 @@ text(s, 0.6, 5.7, 12.1, 1.2, [
 s = new_slide("과제: 두 가지 질문")
 for i, (q, t1, t2) in enumerate([
         ("Q1 · 일관성", "VLM이 Gehl 등급(A–E)을 일관되게 매길 수 있는가?",
-         "두 VLM(3B vs 7B) 간 일치도: quadratic-weighted Cohen's κ\n프롬프트 조건 간 등급 분포 차이"),
+         "같은 이미지에 프롬프트 조건(C1·C2·C3)만 바꿔 등급을 매기고 비교\nquadratic-weighted Cohen's κ, 평균 등급 변화"),
         ("Q2 · 연관성", "VLM이 높은 등급을 준 거리에 실제로 사람이 더 많은가?",
          "결과 변수는 VLM과 독립적으로 측정: RT-DETR 보행자 수, 사람 평가(Place Pulse 'beautiful', UPB 'Human Presence')\nSpearman ρ (E=1 … A=5), 부트스트랩 95% CI")]):
     x = 0.6 + i * 6.2
@@ -203,7 +203,7 @@ text(s, 0.6, 6.35, 12.1, 0.6, "같은 VLM에게 '이 거리가 활기찬가?'를
 # ---------------------------------------------------------------- 5. pipeline
 s = new_slide("파이프라인", kicker="모든 단계는 사전학습 모델 추론만 사용 (fine-tuning 없음)")
 steps = [("거리 사진", "OSV-5M · Place Pulse\n· UPB"), ("CLIP 선별", "OSV만: '건물이 있는\n거리' 상위 1,200장"),
-         ("Qwen2.5-VL", "3B / 7B × 프롬프트\n조건 → JSON"), ("RT-DETR", "보행자(person) 수\n(VLM과 독립)"),
+         ("Qwen2.5-VL", "7B × 프롬프트\n조건 3개 → JSON"), ("RT-DETR", "보행자(person) 수\n(VLM과 독립)"),
          ("분석", "κ 일치도 ·\nSpearman ρ · 그림")]
 for i, (h, b) in enumerate(steps):
     x = 0.6 + i * 2.5
@@ -225,7 +225,6 @@ text(s, 0.6, 6.25, 12.1, 0.6, "facade_visible=false 이미지는 Q2에서 제외
 # ---------------------------------------------------------------- 6. models
 s = new_slide("모델", kicker="3B 이상 모델 추론 (가산점 기준) — 파라미터 수는 코드가 직접 출력한 값")
 rows = [["역할", "모델", "파라미터 수 (코드 출력)", "라이선스"],
-        ["입면 등급 VLM", "Qwen/Qwen2.5-VL-3B-Instruct", params.get("Qwen/Qwen2.5-VL-3B-Instruct", "not run"), "Qwen Research"],
         ["입면 등급 VLM", "Qwen/Qwen2.5-VL-7B-Instruct", params.get("Qwen/Qwen2.5-VL-7B-Instruct", "not run"), "Apache-2.0"],
         ["보행자 검출", "PekingU/rtdetr_r101vd_coco_o365", "76,556,268", "Apache-2.0"],
         ["OSV 사전 선별", "openai/clip-vit-large-patch14", "427,616,513", "모델 카드에 명시 없음"]]
@@ -282,6 +281,7 @@ tree = ["gehl/prompts.py        프롬프트 조건 C1–C3, JSON 스키마",
         "scripts/run_vlm.py        VLM 등급 매기기 (재시작 가능, 원문 출력 보존)",
         "scripts/run_detect.py     보행자 검출",
         "scripts/analyze.py        κ, Spearman, 부트스트랩 CI, 그림",
+        "scripts/make_slides.py    결과 파일에서 이 슬라이드 생성",
         "scripts/demo.sh           20장 end-to-end 데모"]
 tb = text(s, 0.6, 1.7, 12.1, 4.2, tree, size=14, spacing=4)
 for p in tb.text_frame.paragraphs:
@@ -291,44 +291,39 @@ text(s, 0.6, 5.9, 12.1, 1.0, ["사용한 라이브러리: PyTorch, Hugging Face 
                               "토큰은 환경 변수로만 읽고 저장소에 커밋하지 않음 · 실행 방법은 README.md"], size=13, color=INK2)
 
 # ---------------------------------------------------------------- 10. Q1 runs overview
-s = new_slide("결과 Q1-a: 등급 분포는 모델·프롬프트에 크게 의존")
+s = new_slide("결과 Q1-a: 등급 분포는 프롬프트에 크게 의존")
 rows = [["데이터", "모델", "조건", "이미지", "파싱 실패", "입면 보임", "A / B / C / D / E"]]
 for r in S["runs"]:
     rows.append([DS_NAME[r["dataset"]], short(r["model"]), COND_NAME[r["condition"]], r["n"], r["parse_fail"],
                  r["facade_visible"], "/".join(map(str, r["grade_dist"]))])
 table(s, 0.6, 1.3, 8.0, rows, col_w=[1.6, 0.5, 1.3, 0.8, 0.9, 0.9, 2.0], size=10, row_h=0.3)
 pic(s, FIG / "q1_grade_distribution_osv.png", 8.85, 1.3, w=4.0)
-r3, r7 = run("osv", M3, "rubric"), run("osv", M7, "rubric")
 obs = []
-if r3 and r7:
-    c3s = r3["grade_dist"][2] / max(1, sum(r3["grade_dist"]))
-    obs.append(f"OSV, C2에서 3B는 등급의 {c3s:.0%}를 C로 줌 → 거의 한 등급으로 붕괴")
-    obs.append(f"3B는 '입면 보임'을 {r3['facade_visible']}/{r3['n']}장, 7B는 {r7['facade_visible']}/{r7['n']}장에 표시 → 3B 필터가 느슨함")
+for c in ("norubric", "rubric"):
+    r = run("osv", M7, c)
+    if r:
+        top = max(range(5), key=lambda i: r["grade_dist"][i])
+        obs.append(f"OSV, {COND_NAME[c]}: 가장 많은 등급 {'ABCDE'[top]} ({r['grade_dist'][top] / max(1, sum(r['grade_dist'])):.0%}), 입면 보임 {r['facade_visible']}/{r['n']}장")
 obs.append("JSON 파싱 실패: 모든 실행에서 " + str(sum(r["parse_fail"] for r in S["runs"])) + "건")
 text(s, 8.85, 4.6, 4.0, 2.5, obs, size=11, color=INK, spacing=6)
 
-# ---------------------------------------------------------------- 11. Q1 agreement
-s = new_slide("결과 Q1-b: 두 VLM의 등급 일치도는 낮다",
-              kicker="quadratic-weighted Cohen's κ (두 모델 모두 등급을 준 이미지) · 정답 라벨이 없으므로 '정확도'가 아닌 '일치도'")
-rows = [["데이터", "조건", "n", "완전 일치", "κ (등급)", "κ (입면 보임 여부)"]]
-for r in S["q1_models"]:
-    rows.append([DS_NAME[r["dataset"]], COND_NAME[r["condition"]], r["n"], f"{r['exact']:.0%}", f"{r['qwk']:.2f}",
-                 f"{r['fv_kappa']:.2f}"])
-table(s, 0.6, 1.7, 6.6, rows, col_w=[1.7, 1.4, 0.7, 1.0, 0.9, 0.9], size=12, row_h=0.4)
-rows = [["데이터", "모델", "조건 쌍", "n", "평균 점수", "κ"]]
+# ---------------------------------------------------------------- 11. Q1 consistency across prompts
+s = new_slide("결과 Q1-b: 프롬프트만 바꿔도 등급이 달라진다",
+              kicker="같은 7B 모델, 같은 이미지 · quadratic-weighted Cohen's κ · 정답 라벨이 없으므로 '정확도'가 아닌 '일치도'")
+rows = [["데이터", "조건 쌍", "n (둘 다 등급)", "평균 점수 (E=1…A=5)", "κ"]]
 for r in S["q1_conditions"]:
     a, b = r["pair"].split(" vs ")
-    rows.append([DS_NAME[r["dataset"]], short(r["model"]), f"{COND_NAME[a][:2]} vs {COND_NAME[b][:2]}", r["n"],
+    rows.append([DS_NAME[r["dataset"]], f"{COND_NAME[a]} vs {COND_NAME[b]}", r["n"],
                  f"{r['mean1']:.2f} → {r['mean2']:.2f}", f"{r['qwk']:.2f}"])
-table(s, 7.5, 1.7, 5.3, rows, col_w=[1.5, 0.5, 1.1, 0.6, 1.0, 0.6], size=11, row_h=0.36)
+table(s, 0.6, 1.7, 12.1, rows, col_w=[2.6, 4.0, 1.8, 2.6, 1.1], size=13, row_h=0.42)
 text(s, 0.6, 6.2, 12.1, 0.8, "κ 해석 기준(관례): <0.2 미미, 0.2–0.4 약함, 0.4–0.6 보통, >0.6 상당. "
-     "같은 모델도 프롬프트(정의 유무)에 따라 평균 등급이 크게 이동 → 등급은 프롬프트에 민감함", size=12, color=INK2)
+     "정의(C2)를 주면 평균 등급이 낮아지고, 예시(C3)를 주면 높아짐 → 등급은 프롬프트에 민감함", size=12, color=INK2)
 
 # ---------------------------------------------------------------- 12. Q2 figure
 for ds in datasets:
     if ds == "upb":
         continue
-    rr = [q2(ds, m, c) for m in (M3, M7) for c in conds_run]
+    rr = [q2(ds, M7, c) for c in conds_run]
     rr = [r for r in rr if r]
     if not rr:
         continue
@@ -352,27 +347,6 @@ for ds in datasets:
     if ds == "upb":
         text(s, 0.6, 6.3, 12.1, 0.6, "UPB는 n이 20–50으로 작아 신뢰구간이 넓음 — 방향만 참고", size=13, color=INK2)
 
-# ---------------------------------------------------------------- 14. robustness
-if S.get("q2_common"):
-    s = new_slide("견고성 점검: 같은 이미지 집합에서 3B vs 7B",
-                  kicker="7B가 '입면 보임'으로 판단하고 두 모델 모두 등급을 준 이미지만 사용 → 필터 차이 제거")
-    rows = [["데이터", "조건", "모델", "결과 변수", "n", "ρ [95% CI]"]]
-    for r in S["q2_common"]:
-        rows.append([DS_NAME[r["dataset"]], COND_NAME[r["condition"]], short(r["model"]),
-                     "보행자 수" if r["outcome"] == "n_people" else "사람: beautiful", r["n"], fmt_ci(r)])
-    table(s, 0.6, 1.6, 12.1, rows, col_w=[2.2, 1.8, 0.9, 2.6, 1.0, 3.6], size=10, row_h=0.29)
-if S.get("q2_upright"):
-    u = S["q2_upright"]
-    s = new_slide("견고성 점검: 뒤집힌 OSV 이미지 제외",
-                  kicker=f"Mapillary 일부 이미지가 180° 뒤집혀 저장됨 → CLIP으로 {u[0]['n_flagged']}장 표시 (육안 확인 8장 중 6장이 실제로 뒤집힘)")
-    rows = [["모델", "조건", "n", "ρ [95% CI] (보행자 수)", "원래 ρ"]]
-    for r in u:
-        orig = q2(r["dataset"], r["model"], r["condition"])
-        rows.append([short(r["model"]), COND_NAME[r["condition"]], r["n"], fmt_ci(r), f"{orig['rho']:+.2f}" if orig else "-"])
-    table(s, 0.6, 1.7, 8.0, rows, col_w=[1.0, 1.8, 1.0, 2.8, 1.4], size=13, row_h=0.42)
-    text(s, 9.0, 1.7, 3.7, 4.0, ["뒤집힌 이미지를 빼도 상관계수는 거의 변하지 않음",
-                                 "뒤집힌 이미지도 VLM은 대부분 등급을 매김 (예시 슬라이드의 D등급 사진)"], size=14, spacing=12)
-
 # ---------------------------------------------------------------- 15. examples
 for ds in ["osv", "pp"]:
     f = FIG / f"examples_{ds}_{M7}_rubric.png"
@@ -386,7 +360,7 @@ lims = [("시점·각도", "차량 탑재 스트리트뷰는 입면을 비스듬
         ("결과 변수의 잡음", "사진 한 장의 보행자 수는 촬영 시각·요일·날씨에 좌우됨. 체류(staying)가 아니라 '찍힌 사람 수'"),
         ("인과가 아닌 상관", "상업 가로는 활성 입면과 많은 사람을 동시에 가짐 → 교란 변수, 상관만 보일 수 있음"),
         ("정답 라벨 없음", "VLM 등급의 정확도가 아니라 모델 간·조건 간 일치도만 측정"),
-        ("표본·데이터 품질", "OSV는 CLIP으로 선별했고 일부는 뒤집힌 이미지. Place Pulse는 'beautiful' 점수만 사용 가능, UPB는 50장으로 작음")]
+        ("표본·데이터 품질", "OSV는 CLIP으로 선별했고 일부 이미지는 180° 뒤집혀 있음. Place Pulse는 'beautiful' 점수만 사용 가능, UPB는 50장으로 작음")]
 for i, (h, b) in enumerate(lims):
     y = 1.4 + i * 1.12
     box(s, 0.6, y, 12.1, 0.95)
@@ -396,9 +370,9 @@ for i, (h, b) in enumerate(lims):
 # ---------------------------------------------------------------- 17. conclusion
 s = new_slide("결론", dark=True)
 concl = []
-k = [r["qwk"] for r in S["q1_models"]]
+k = [r["qwk"] for r in S["q1_conditions"]]
 if k:
-    concl.append(f"Q1: 3B와 7B의 등급 일치도는 κ = {min(k):.2f}–{max(k):.2f}. 프롬프트 정의 유무만으로도 평균 등급이 크게 이동 → 현재 VLM의 Gehl 등급은 모델·프롬프트에 민감함")
+    concl.append(f"Q1: 같은 7B 모델이라도 프롬프트 조건 간 등급 일치도는 κ = {min(k):.2f}–{max(k):.2f} (약함~보통). 평균 등급도 조건에 따라 이동 → Gehl 등급은 프롬프트에 민감함")
 q = [q2(d, M7, "rubric") for d in datasets if q2(d, M7, "rubric")]
 if q:
     concl.append("Q2 (7B · C2, 보행자 수): " + " · ".join(f"{DS_NAME[r['dataset']]} ρ = {r['rho']:+.2f} (n={r['n']})" for r in q))
@@ -406,10 +380,8 @@ c3 = [q2(d, M7, "fewshot") for d in datasets if q2(d, M7, "fewshot")]
 if c3:
     concl.append("C3 few-shot (7B): 예시를 주면 '입면 보임' 판정이 크게 엄격해짐 · " + " · ".join(f"{DS_NAME[r['dataset']]} ρ = {r['rho']:+.2f} (n={r['n']})" for r in c3))
 big = [r for r in S["q2"] if r["model"] == M7 and r["outcome"] == "n_people" and r["dataset"] != "upb"]
-small = [r for r in S["q2"] if r["model"] == M3 and r["outcome"] == "n_people" and r["dataset"] != "upb"]
-if big and small:
-    concl.append(f"해석: 7B 등급은 보행자 수와 같은 방향(활성 입면일수록 사람이 많음)으로 약한~보통 상관(ρ {min(r['rho'] for r in big):+.2f}…{max(r['rho'] for r in big):+.2f}), "
-                 f"3B 등급은 거의 무상관(ρ {min(r['rho'] for r in small):+.2f}…{max(r['rho'] for r in small):+.2f}) → 결론이 측정 도구(모델)에 좌우됨. 인과 검증이 아님")
+if big:
+    concl.append(f"해석: 활성 입면 등급일수록 보행자가 많다는 방향은 Gehl의 주장과 일치하지만 크기는 약함~보통(ρ {min(r['rho'] for r in big):+.2f}…{max(r['rho'] for r in big):+.2f}). 상관일 뿐 인과 검증이 아님")
 concl.append("다음 단계: 시간대가 통제된 보행량 데이터, 고해상도 정면 사진, 사람이 매긴 Gehl 등급으로 정확도 측정")
 text(s, 0.8, 1.6, 11.7, 5.0, concl, size=18, color=WHITE, spacing=16)
 

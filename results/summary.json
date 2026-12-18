@@ -2,36 +2,6 @@
  "runs": [
   {
    "dataset": "osv",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "norubric",
-   "n": 1200,
-   "parse_fail": 0,
-   "facade_visible": 1154,
-   "grade_dist": [
-    339,
-    761,
-    14,
-    0,
-    40
-   ]
-  },
-  {
-   "dataset": "osv",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "rubric",
-   "n": 1200,
-   "parse_fail": 0,
-   "facade_visible": 1193,
-   "grade_dist": [
-    0,
-    17,
-    1157,
-    19,
-    0
-   ]
-  },
-  {
-   "dataset": "osv",
    "model": "Qwen2.5-VL-7B-Instruct",
    "condition": "fewshot",
    "n": 1200,
@@ -73,36 +43,6 @@
     416,
     465,
     10
-   ]
-  },
-  {
-   "dataset": "pp",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "norubric",
-   "n": 1200,
-   "parse_fail": 0,
-   "facade_visible": 808,
-   "grade_dist": [
-    278,
-    505,
-    12,
-    0,
-    13
-   ]
-  },
-  {
-   "dataset": "pp",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "rubric",
-   "n": 1200,
-   "parse_fail": 0,
-   "facade_visible": 1097,
-   "grade_dist": [
-    0,
-    23,
-    1026,
-    48,
-    0
    ]
   },
   {
@@ -152,36 +92,6 @@
   },
   {
    "dataset": "upb",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "norubric",
-   "n": 50,
-   "parse_fail": 0,
-   "facade_visible": 32,
-   "grade_dist": [
-    5,
-    27,
-    0,
-    0,
-    0
-   ]
-  },
-  {
-   "dataset": "upb",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "rubric",
-   "n": 50,
-   "parse_fail": 0,
-   "facade_visible": 47,
-   "grade_dist": [
-    0,
-    5,
-    41,
-    1,
-    0
-   ]
-  },
-  {
-   "dataset": "upb",
    "model": "Qwen2.5-VL-7B-Instruct",
    "condition": "fewshot",
    "n": 50,
@@ -226,78 +136,7 @@
    ]
   }
  ],
- "q1_models": [
-  {
-   "dataset": "osv",
-   "condition": "norubric",
-   "pair": "Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct",
-   "n": 1143,
-   "exact": 0.12598425196850394,
-   "qwk": 0.1258153318455879,
-   "fv_kappa": 0.4843962008141113,
-   "fv_n": 1200
-  },
-  {
-   "dataset": "osv",
-   "condition": "rubric",
-   "pair": "Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct",
-   "n": 1012,
-   "exact": 0.42292490118577075,
-   "qwk": 0.059399695541687114,
-   "fv_kappa": 0.04103128438924686,
-   "fv_n": 1200
-  },
-  {
-   "dataset": "pp",
-   "condition": "norubric",
-   "pair": "Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct",
-   "n": 756,
-   "exact": 0.07936507936507936,
-   "qwk": 0.059433940351203196,
-   "fv_kappa": 0.7826197498220279,
-   "fv_n": 1200
-  },
-  {
-   "dataset": "pp",
-   "condition": "rubric",
-   "pair": "Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct",
-   "n": 685,
-   "exact": 0.291970802919708,
-   "qwk": 0.07965169765302405,
-   "fv_kappa": 0.22204213938411677,
-   "fv_n": 1200
-  },
-  {
-   "dataset": "upb",
-   "condition": "norubric",
-   "pair": "Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct",
-   "n": 30,
-   "exact": 0.16666666666666666,
-   "qwk": 0.1777777777777778,
-   "fv_kappa": 0.7803163444639719,
-   "fv_n": 50
-  },
-  {
-   "dataset": "upb",
-   "condition": "rubric",
-   "pair": "Qwen2.5-VL-3B-Instruct vs Qwen2.5-VL-7B-Instruct",
-   "n": 19,
-   "exact": 0.47368421052631576,
-   "qwk": 0.3214285714285715,
-   "fv_kappa": 0.07529722589167775,
-   "fv_n": 50
-  }
- ],
  "q1_conditions": [
-  {
-   "dataset": "osv",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "pair": "norubric vs rubric",
-   "n": 1151,
-   "mean1": 4.175499565595135,
-   "mean2": 3.000868809730669,
-   "qwk": 0.039922915408289406
-  },
   {
    "dataset": "osv",
    "model": "Qwen2.5-VL-7B-Instruct",
@@ -327,15 +166,6 @@
   },
   {
    "dataset": "pp",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "pair": "norubric vs rubric",
-   "n": 807,
-   "mean1": 4.280049566294919,
-   "mean2": 3.0086741016109046,
-   "qwk": 0.02732926375760103
-  },
-  {
-   "dataset": "pp",
    "model": "Qwen2.5-VL-7B-Instruct",
    "pair": "fewshot vs norubric",
    "n": 160,
@@ -360,15 +190,6 @@
    "mean1": 3.0190895741556534,
    "mean2": 2.3715124816446402,
    "qwk": 0.3024655511894342
-  },
-  {
-   "dataset": "upb",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "pair": "norubric vs rubric",
-   "n": 31,
-   "mean1": 4.161290322580645,
-   "mean2": 3.161290322580645,
-   "qwk": 0.16216216216216206
   },
   {
    "dataset": "upb",
@@ -401,56 +222,6 @@
  "q2": [
   {
    "dataset": "osv",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "norubric",
-   "outcome": "n_people",
-   "n": 1154,
-   "excluded": 46,
-   "rho": -0.03603187406243892,
-   "ci": [
-    -0.09225417056331718,
-    0.022817393862967505
-   ],
-   "p": 0.22129413709677193,
-   "mean_by_grade": {
-    "A": 1.3392330383480826,
-    "B": 1.4796320630749014,
-    "C": 0.6428571428571429,
-    "E": 0.95
-   },
-   "n_by_grade": {
-    "A": 339,
-    "B": 761,
-    "C": 14,
-    "E": 40
-   }
-  },
-  {
-   "dataset": "osv",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "rubric",
-   "outcome": "n_people",
-   "n": 1193,
-   "excluded": 7,
-   "rho": 0.0963690662284291,
-   "ci": [
-    0.04350173636989182,
-    0.14861262579601198
-   ],
-   "p": 0.0008596383594728858,
-   "mean_by_grade": {
-    "B": 3.411764705882353,
-    "C": 1.3630077787381158,
-    "D": 0.3684210526315789
-   },
-   "n_by_grade": {
-    "B": 17,
-    "C": 1157,
-    "D": 19
-   }
-  },
-  {
-   "dataset": "osv",
    "model": "Qwen2.5-VL-7B-Instruct",
    "condition": "fewshot",
    "outcome": "n_people",
@@ -458,8 +229,8 @@
    "excluded": 724,
    "rho": 0.21264745330174603,
    "ci": [
-    0.12994775007569784,
-    0.29564157227265203
+    0.12315291063879369,
+    0.29822980763464985
    ],
    "p": 2.8567084351084315e-06,
    "mean_by_grade": {
@@ -486,8 +257,8 @@
    "excluded": 30,
    "rho": 0.3171066757663649,
    "ci": [
-    0.25993366042192995,
-    0.3714746247901686
+    0.2595029080086113,
+    0.37218087210828105
    ],
    "p": 9.646527541827307e-29,
    "mean_by_grade": {
@@ -512,8 +283,8 @@
    "excluded": 186,
    "rho": 0.3293729667943118,
    "ci": [
-    0.2712149702981744,
-    0.3872980317190332
+    0.26875165464112544,
+    0.38627797555923793
    ],
    "p": 4.3935977544241194e-27,
    "mean_by_grade": {
@@ -531,106 +302,6 @@
   },
   {
    "dataset": "pp",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "norubric",
-   "outcome": "n_people",
-   "n": 808,
-   "excluded": 392,
-   "rho": 0.010597111602922517,
-   "ci": [
-    -0.05440794000522566,
-    0.08143043490499854
-   ],
-   "p": 0.7635909420083574,
-   "mean_by_grade": {
-    "A": 0.381294964028777,
-    "B": 0.29504950495049503,
-    "C": 0.25,
-    "E": 0.3076923076923077
-   },
-   "n_by_grade": {
-    "A": 278,
-    "B": 505,
-    "C": 12,
-    "E": 13
-   }
-  },
-  {
-   "dataset": "pp",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "norubric",
-   "outcome": "PlacePulse beautiful score (human)",
-   "n": 808,
-   "excluded": 392,
-   "rho": 0.11336275307478583,
-   "ci": [
-    0.03881351794390855,
-    0.1830520248003388
-   ],
-   "p": 0.0012474762346997242,
-   "mean_by_grade": {
-    "A": 25.173474250079916,
-    "B": 24.648993070998994,
-    "C": 14.89954408009847,
-    "E": 21.061798902658317
-   },
-   "n_by_grade": {
-    "A": 278,
-    "B": 505,
-    "C": 12,
-    "E": 13
-   }
-  },
-  {
-   "dataset": "pp",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "rubric",
-   "outcome": "n_people",
-   "n": 1097,
-   "excluded": 103,
-   "rho": 0.08976034042215592,
-   "ci": [
-    0.04992663191651526,
-    0.13295816156684637
-   ],
-   "p": 0.0029244452218098343,
-   "mean_by_grade": {
-    "B": 0.43478260869565216,
-    "C": 0.27387914230019494,
-    "D": 0.0
-   },
-   "n_by_grade": {
-    "B": 23,
-    "C": 1026,
-    "D": 48
-   }
-  },
-  {
-   "dataset": "pp",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "rubric",
-   "outcome": "PlacePulse beautiful score (human)",
-   "n": 1097,
-   "excluded": 103,
-   "rho": 0.16326945719531694,
-   "ci": [
-    0.10734536226109802,
-    0.21825909383401043
-   ],
-   "p": 5.3879011223385864e-08,
-   "mean_by_grade": {
-    "B": 27.88850601859715,
-    "C": 25.065142429827713,
-    "D": 21.324723720550537
-   },
-   "n_by_grade": {
-    "B": 23,
-    "C": 1026,
-    "D": 48
-   }
-  },
-  {
-   "dataset": "pp",
    "model": "Qwen2.5-VL-7B-Instruct",
    "condition": "fewshot",
    "outcome": "n_people",
@@ -638,8 +309,8 @@
    "excluded": 1040,
    "rho": 0.16561000070002618,
    "ci": [
-    0.004433739368391333,
-    0.3021850915028659
+    0.027459656615163707,
+    0.3039953141689836
    ],
    "p": 0.036360893934237255,
    "mean_by_grade": {
@@ -664,8 +335,8 @@
    "excluded": 1040,
    "rho": 0.05092368484642627,
    "ci": [
-    -0.13209211518753164,
-    0.23499855920408966
+    -0.1326888858152269,
+    0.24021493415754377
    ],
    "p": 0.5224951706937603,
    "mean_by_grade": {
@@ -690,8 +361,8 @@
    "excluded": 382,
    "rho": 0.10442895254946344,
    "ci": [
-    0.03686339644955912,
-    0.177674129950099
+    0.03488713054501616,
+    0.17275479348244277
    ],
    "p": 0.0027865481399117703,
    "mean_by_grade": {
@@ -716,8 +387,8 @@
    "excluded": 382,
    "rho": 0.10961545692749293,
    "ci": [
-    0.04446782253324421,
-    0.17544290641320207
+    0.04162541525471291,
+    0.17833026735451576
    ],
    "p": 0.0016909191182363323,
    "mean_by_grade": {
@@ -742,8 +413,8 @@
    "excluded": 515,
    "rho": 0.20206595797409677,
    "ci": [
-    0.12475062530840202,
-    0.27841884292619046
+    0.12739282435030275,
+    0.2762311275990166
    ],
    "p": 9.605604197187942e-08,
    "mean_by_grade": {
@@ -768,8 +439,8 @@
    "excluded": 515,
    "rho": 0.02512467268892412,
    "ci": [
-    -0.046627240149312334,
-    0.09943735329115284
+    -0.04678995721892062,
+    0.09991811254290645
    ],
    "p": 0.5115164376532904,
    "mean_by_grade": {
@@ -787,98 +458,6 @@
   },
   {
    "dataset": "upb",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "norubric",
-   "outcome": "n_people",
-   "n": 32,
-   "excluded": 18,
-   "rho": 0.211975264021658,
-   "ci": [
-    -0.2284496631311433,
-    0.5727271075255592
-   ],
-   "p": 0.2441406120343746,
-   "mean_by_grade": {
-    "A": 6.8,
-    "B": 2.6296296296296298
-   },
-   "n_by_grade": {
-    "A": 5,
-    "B": 27
-   }
-  },
-  {
-   "dataset": "upb",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "norubric",
-   "outcome": "UPB human presence (human, 0-3)",
-   "n": 27,
-   "excluded": 23,
-   "rho": 0.1837432394527671,
-   "ci": [
-    -0.23994336968015298,
-    0.5716945099648363
-   ],
-   "p": 0.3589200484487022,
-   "mean_by_grade": {
-    "A": 1.2,
-    "B": 0.6818181818181818
-   },
-   "n_by_grade": {
-    "A": 5,
-    "B": 22
-   }
-  },
-  {
-   "dataset": "upb",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "rubric",
-   "outcome": "n_people",
-   "n": 47,
-   "excluded": 3,
-   "rho": 0.22304813985894956,
-   "ci": [
-    -0.14001792680718597,
-    0.5379227398370106
-   ],
-   "p": 0.13180491460847543,
-   "mean_by_grade": {
-    "B": 6.4,
-    "C": 2.2195121951219514,
-    "D": 0.0
-   },
-   "n_by_grade": {
-    "B": 5,
-    "C": 41,
-    "D": 1
-   }
-  },
-  {
-   "dataset": "upb",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "rubric",
-   "outcome": "UPB human presence (human, 0-3)",
-   "n": 41,
-   "excluded": 9,
-   "rho": 0.2555551022518677,
-   "ci": [
-    -0.14797653413753942,
-    0.5671540587103489
-   ],
-   "p": 0.10682007306728813,
-   "mean_by_grade": {
-    "B": 1.6,
-    "C": 0.6285714285714286,
-    "D": 0.0
-   },
-   "n_by_grade": {
-    "B": 5,
-    "C": 35,
-    "D": 1
-   }
-  },
-  {
-   "dataset": "upb",
    "model": "Qwen2.5-VL-7B-Instruct",
    "condition": "fewshot",
    "outcome": "n_people",
@@ -886,8 +465,8 @@
    "excluded": 38,
    "rho": 0.7483987200165318,
    "ci": [
-    0.4020577778187403,
-    0.9450263218656323
+    0.41902414918350345,
+    0.9516735646705645
    ],
    "p": 0.005110524119960938,
    "mean_by_grade": {
@@ -910,8 +489,8 @@
    "excluded": 41,
    "rho": 0.3020202248463109,
    "ci": [
-    -0.5409962746140979,
-    0.951661902861773
+    -0.5,
+    0.9639520422837481
    ],
    "p": 0.42959962624837744,
    "mean_by_grade": {
@@ -934,8 +513,8 @@
    "excluded": 17,
    "rho": 0.4106584418056142,
    "ci": [
-    0.027963734712757538,
-    0.711913467503148
+    -0.0037347914909249664,
+    0.7087966227363582
    ],
    "p": 0.01760226860330283,
    "mean_by_grade": {
@@ -960,8 +539,8 @@
    "excluded": 21,
    "rho": 0.05415303888751795,
    "ci": [
-    -0.36652874909314825,
-    0.4500559518459244
+    -0.3846469630076307,
+    0.4426967391559195
    ],
    "p": 0.7802448377596285,
    "mean_by_grade": {
@@ -986,8 +565,8 @@
    "excluded": 31,
    "rho": 0.5692841672478153,
    "ci": [
-    0.17173053750274964,
-    0.8523898590835901
+    0.14487944669168235,
+    0.8455661254377831
    ],
    "p": 0.01095769785072953,
    "mean_by_grade": {
@@ -1014,8 +593,8 @@
    "excluded": 34,
    "rho": 0.5443892875172537,
    "ci": [
-    0.09245710393953713,
-    0.8662857162363717
+    0.08744016743217409,
+    0.861025538574648
    ],
    "p": 0.02923953162000453,
    "mean_by_grade": {
@@ -1032,283 +611,6 @@
     "D": 5,
     "E": 1
    }
-  }
- ],
- "q2_common": [
-  {
-   "dataset": "osv",
-   "condition": "norubric",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "outcome": "n_people",
-   "n": 1143,
-   "rho": -0.03520298217658257,
-   "ci": [
-    -0.09378679700972363,
-    0.02226988301692689
-   ],
-   "p": 0.23435359518250845
-  },
-  {
-   "dataset": "osv",
-   "condition": "norubric",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "outcome": "n_people",
-   "n": 1143,
-   "rho": 0.3227324955927318,
-   "ci": [
-    0.26868276719510775,
-    0.3797608349934832
-   ],
-   "p": 4.0705746573300355e-29
-  },
-  {
-   "dataset": "osv",
-   "condition": "rubric",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "outcome": "n_people",
-   "n": 1012,
-   "rho": 0.09625150270199741,
-   "ci": [
-    0.028744064362062255,
-    0.1531683771142296
-   ],
-   "p": 0.002174642106578398
-  },
-  {
-   "dataset": "osv",
-   "condition": "rubric",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "outcome": "n_people",
-   "n": 1012,
-   "rho": 0.32840151985604327,
-   "ci": [
-    0.2665132341743479,
-    0.3835763067809869
-   ],
-   "p": 7.104211447295133e-27
-  },
-  {
-   "dataset": "pp",
-   "condition": "norubric",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "outcome": "n_people",
-   "n": 756,
-   "rho": 0.003426141990814323,
-   "ci": [
-    -0.06502191248505623,
-    0.07452110644834738
-   ],
-   "p": 0.9250712432542458
-  },
-  {
-   "dataset": "pp",
-   "condition": "norubric",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "outcome": "PlacePulse beautiful score (human)",
-   "n": 756,
-   "rho": 0.12821482288802977,
-   "ci": [
-    0.0593553223256599,
-    0.19962844242384353
-   ],
-   "p": 0.00040918549599052725
-  },
-  {
-   "dataset": "pp",
-   "condition": "norubric",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "outcome": "n_people",
-   "n": 756,
-   "rho": 0.10799008313136778,
-   "ci": [
-    0.03732391648288378,
-    0.18075838040344236
-   ],
-   "p": 0.0029488373826245364
-  },
-  {
-   "dataset": "pp",
-   "condition": "norubric",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "outcome": "PlacePulse beautiful score (human)",
-   "n": 756,
-   "rho": 0.09062459161248076,
-   "ci": [
-    0.019817465216622535,
-    0.1608401984542401
-   ],
-   "p": 0.012675012231589849
-  },
-  {
-   "dataset": "pp",
-   "condition": "rubric",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "outcome": "n_people",
-   "n": 685,
-   "rho": 0.06764891692706389,
-   "ci": [
-    0.005501944808345412,
-    0.13375432823193983
-   ],
-   "p": 0.07683795191558586
-  },
-  {
-   "dataset": "pp",
-   "condition": "rubric",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "outcome": "PlacePulse beautiful score (human)",
-   "n": 685,
-   "rho": 0.15078544642338965,
-   "ci": [
-    0.08067131639029822,
-    0.2151102299404868
-   ],
-   "p": 7.435604058173097e-05
-  },
-  {
-   "dataset": "pp",
-   "condition": "rubric",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "outcome": "n_people",
-   "n": 685,
-   "rho": 0.20206595797409677,
-   "ci": [
-    0.12718534436616902,
-    0.2744442141279478
-   ],
-   "p": 9.605604197187942e-08
-  },
-  {
-   "dataset": "pp",
-   "condition": "rubric",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "outcome": "PlacePulse beautiful score (human)",
-   "n": 685,
-   "rho": 0.02512467268892412,
-   "ci": [
-    -0.05357822765802347,
-    0.10017770615923494
-   ],
-   "p": 0.5115164376532904
-  },
-  {
-   "dataset": "upb",
-   "condition": "norubric",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "outcome": "n_people",
-   "n": 30,
-   "rho": 0.2130532647216538,
-   "ci": [
-    -0.2561192397430635,
-    0.5960383102608584
-   ],
-   "p": 0.25831023837870615
-  },
-  {
-   "dataset": "upb",
-   "condition": "norubric",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "outcome": "n_people",
-   "n": 30,
-   "rho": 0.4395671577277548,
-   "ci": [
-    0.01302241425291891,
-    0.7503910325211911
-   ],
-   "p": 0.015078811924531105
-  },
-  {
-   "dataset": "upb",
-   "condition": "rubric",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "outcome": "n_people",
-   "n": 19,
-   "rho": 0.2047375696415182,
-   "ci": [
-    -0.3821901444196936,
-    0.6851041047474016
-   ],
-   "p": 0.4004573909948054
-  },
-  {
-   "dataset": "upb",
-   "condition": "rubric",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "outcome": "n_people",
-   "n": 19,
-   "rho": 0.5692841672478153,
-   "ci": [
-    0.1335774856872669,
-    0.8437112766175426
-   ],
-   "p": 0.01095769785072953
-  }
- ],
- "q2_upright": [
-  {
-   "dataset": "osv",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "norubric",
-   "n": 1117,
-   "n_flagged": 38,
-   "rho": -0.016743555707389664,
-   "ci": [
-    -0.07490847712173586,
-    0.04201850792980321
-   ],
-   "p": 0.5761561105313154
-  },
-  {
-   "dataset": "osv",
-   "model": "Qwen2.5-VL-3B-Instruct",
-   "condition": "rubric",
-   "n": 1158,
-   "n_flagged": 38,
-   "rho": 0.10718672133985525,
-   "ci": [
-    0.05055581946299007,
-    0.1596262008451308
-   ],
-   "p": 0.0002580936379996635
-  },
-  {
-   "dataset": "osv",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "condition": "fewshot",
-   "n": 468,
-   "n_flagged": 38,
-   "rho": 0.22110111505778332,
-   "ci": [
-    0.13244740852679918,
-    0.30386540069947804
-   ],
-   "p": 1.3635137342933229e-06
-  },
-  {
-   "dataset": "osv",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "condition": "norubric",
-   "n": 1132,
-   "n_flagged": 38,
-   "rho": 0.3312746815072379,
-   "ci": [
-    0.2724641526763913,
-    0.39143340943882265
-   ],
-   "p": 2.129516249932239e-30
-  },
-  {
-   "dataset": "osv",
-   "model": "Qwen2.5-VL-7B-Instruct",
-   "condition": "rubric",
-   "n": 985,
-   "n_flagged": 38,
-   "rho": 0.33698945316461154,
-   "ci": [
-    0.27981289751523053,
-    0.39348444078211764
-   ],
-   "p": 1.3923808441860635e-27
   }
  ]
 }

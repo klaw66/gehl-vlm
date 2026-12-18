@@ -6,8 +6,8 @@ stops and other activities is seven times greater in front of active rather than
 
 This project asks two questions at scale with off-the-shelf foundation models (no fine-tuning):
 
-- **Q1. Consistency** – can a VLM assign Gehl's facade grades (A–E) consistently?
-  (agreement between two VLMs; effect of the prompt condition)
+- **Q1. Consistency** – does the VLM assign Gehl's facade grades (A–E) consistently when only the
+  prompt condition changes (same images, same model)?
 - **Q2. Association** – do streets graded higher show more street activity, measured
   *independently* of the VLM (pedestrian count from an object detector; human perception labels)?
 
@@ -18,7 +18,6 @@ The whole pipeline (prompting, inference, parsing, detection, analysis) is writt
 
 | Role | Model | Parameters (printed by the code) |
 |---|---|---|
-| Facade grader (VLM) | `Qwen/Qwen2.5-VL-3B-Instruct` | see `results/param_counts.txt` |
 | Facade grader (VLM) | `Qwen/Qwen2.5-VL-7B-Instruct` | see `results/param_counts.txt` |
 | Pedestrian counter | `PekingU/rtdetr_r101vd_coco_o365` (RT-DETR, COCO "person", score ≥ 0.5) | 76.6M |
 | Screening of OSV images | `openai/clip-vit-large-patch14` (zero-shot) | 427.6M |
@@ -71,11 +70,8 @@ python scripts/prepare_data.py osv --clip-top 1200 --n 1200
 # 2. pedestrian counts (independent outcome)
 python scripts/run_detect.py --dataset osv             # also: pp, upb
 
-# 3. VLM grading: {3B, 7B} x {norubric, rubric} x {osv, pp, upb}
+# 3. VLM grading: 7B x {norubric, rubric, fewshot} x {osv, pp, upb}
 python scripts/run_vlm.py --model Qwen/Qwen2.5-VL-7B-Instruct --condition rubric --dataset osv --batch 16
-
-# 3b. data-quality check: flag upside-down OSV images (CLIP), used as a robustness check
-python scripts/check_orientation.py --dataset osv
 
 # 4. analysis -> results/summary.md, results/summary.json, results/figures/
 python scripts/analyze.py
@@ -85,8 +81,8 @@ python scripts/make_slides.py                      # slides/gehl_vlm_slides.pptx
 
 ## What was run
 
-3B and 7B × {no rubric, rubric} on all three datasets (1,200 + 1,200 + 50 images),
-7B × few-shot on all three. 0 JSON parse failures in every run. All numbers are in
+Qwen2.5-VL-7B × {no rubric, rubric, few-shot} on all three datasets (1,200 + 1,200 + 50 images).
+0 JSON parse failures in every run. All numbers are in
 `results/summary.md`; raw model text is kept in the `raw` column of `results/vlm/*.csv`.
 
 Quick end-to-end demo on 20 images (~40 s on one RTX 3090 once models are cached):
@@ -108,3 +104,6 @@ fewshot/examples.json   few-shot examples (image ids + JSON answers)
 slides/              generated deck
 results/             manifests, raw VLM outputs (incl. raw text), detections, summary, figures
 ```
+
+An earlier version also ran Qwen2.5-VL-3B and a CLIP upside-down-image check; they were dropped to keep
+the analysis short. The 3B outputs are kept in `results/unused_3b/` and are not used by `analyze.py`.

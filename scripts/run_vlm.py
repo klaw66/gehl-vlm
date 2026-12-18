@@ -22,7 +22,7 @@ RES = Path(os.environ.get("GEHL_RESULTS", ROOT / "results"))
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default="Qwen/Qwen2.5-VL-3B-Instruct")
+    ap.add_argument("--model", default="Qwen/Qwen2.5-VL-7B-Instruct")
     ap.add_argument("--condition", default="rubric", choices=["norubric", "rubric", "fewshot"])
     ap.add_argument("--dataset", default="osv")
     ap.add_argument("--limit", type=int, default=None)
