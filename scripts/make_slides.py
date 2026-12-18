@@ -116,7 +116,7 @@ def pic(slide, path, x, y, w=None, h=None):
 
 
 def short(m):
-    return "7B" if "7B" in m else "3B"
+    return m.split("-")[-2]  # "Qwen2.5-VL-7B-Instruct" -> "7B"
 
 
 def fmt_ci(r):

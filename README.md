@@ -104,6 +104,3 @@ fewshot/examples.json   few-shot examples (image ids + JSON answers)
 slides/              generated deck
 results/             manifests, raw VLM outputs (incl. raw text), detections, summary, figures
 ```
-
-An earlier version also ran Qwen2.5-VL-3B and a CLIP upside-down-image check; they were dropped to keep
-the analysis short. The 3B outputs are kept in `results/unused_3b/` and are not used by `analyze.py`.
