@@ -76,7 +76,6 @@ python scripts/run_vlm.py --model Qwen/Qwen2.5-VL-7B-Instruct --condition rubric
 # 4. analysis -> results/summary.md, results/summary.json, results/figures/
 python scripts/analyze.py
 python scripts/make_examples.py --dataset osv      # one random image per grade
-python scripts/make_slides.py                      # slides/gehl_vlm_slides.pptx from summary.json
 ```
 
 ## What was run
@@ -94,8 +93,8 @@ The same steps in one go: `bash scripts/demo.sh` (~2 min on one RTX 3090; output
 gehl/prompts.py      prompt conditions (rubric text from Gehl et al. 2006)
 gehl/vlm.py          Qwen2.5-VL loading, batched generation, JSON parsing, parameter count
 gehl/detect.py       RT-DETR pedestrian counting
-scripts/             data prep, screening, inference, analysis, figures, slides, demo
+scripts/             data prep, screening, inference, analysis, figures, demo
 fewshot/examples.json   few-shot examples (image ids + JSON answers)
-slides/              generated deck
+slides/              slide deck
 results/             manifests, raw VLM outputs (incl. raw text), detections, summary, figures
 ```
